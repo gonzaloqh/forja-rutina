@@ -1,0 +1,85 @@
+[
+  {
+    "id": "lunes",
+    "nombre": "Lunes",
+    "titulo": "Brazos y espalda",
+    "ejercicios": [
+      "curl",
+      "triceps",
+      "row",
+      "row1",
+      "hammer"
+    ],
+    "descanso": false
+  },
+  {
+    "id": "martes",
+    "nombre": "Martes",
+    "titulo": "Glúteos y piernas",
+    "ejercicios": [
+      "hip",
+      "squat",
+      "rdl",
+      "calf",
+      "crunch"
+    ],
+    "descanso": false
+  },
+  {
+    "id": "miercoles",
+    "nombre": "Miércoles",
+    "titulo": "Pecho, hombros y brazos",
+    "ejercicios": [
+      "press",
+      "incline",
+      "shoulder",
+      "lateral",
+      "preacher",
+      "skull"
+    ],
+    "descanso": false
+  },
+  {
+    "id": "jueves",
+    "nombre": "Jueves",
+    "titulo": "Recuperación",
+    "ejercicios": [],
+    "descanso": true
+  },
+  {
+    "id": "viernes",
+    "nombre": "Viernes",
+    "titulo": "Glúteos y piernas",
+    "ejercicios": [
+      "hip",
+      "rdl",
+      "split",
+      "squat",
+      "calf",
+      "crunch"
+    ],
+    "descanso": false
+  },
+  {
+    "id": "sabado",
+    "nombre": "Sábado",
+    "titulo": "Brazos, espalda y pecho",
+    "ejercicios": [
+      "curl",
+      "triceps",
+      "row1",
+      "row",
+      "press",
+      "reverse",
+      "skull"
+    ],
+    "descanso": false
+  },
+  {
+    "id": "domingo",
+    "nombre": "Domingo",
+    "titulo": "Recuperación",
+    "ejercicios": [],
+    "descanso": true
+  }
+]
