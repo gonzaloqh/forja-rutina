@@ -31,8 +31,8 @@
     "series": 3,
     "repeticiones": 12,
     "descansoSegundos": 90,
-    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/triceps/dumbbell-one-arm-triceps-extension.gif",
-    "mediaId": "triceps/dumbbell-one-arm-triceps-extension",
+    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/triceps/dumbbell-seated-triceps-extension.gif",
+    "mediaId": "triceps/dumbbell-seated-triceps-extension",
     "indicacion": "Mantén el brazo estable; repeticiones por lado."
   },
   {
@@ -55,8 +55,8 @@
     "series": 3,
     "repeticiones": 10,
     "descansoSegundos": 90,
-    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/lats/dumbbell-one-arm-row.gif",
-    "mediaId": "lats/dumbbell-one-arm-row",
+    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/upper-back/dumbbell-one-arm-bent-over-row.gif",
+    "mediaId": "upper-back/dumbbell-one-arm-bent-over-row",
     "indicacion": "Apoya una mano; repeticiones por lado."
   },
   {
@@ -67,8 +67,8 @@
     "series": 3,
     "repeticiones": 12,
     "descansoSegundos": 120,
-    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/glutes/barbell-hip-thrust.gif",
-    "mediaId": "glutes/barbell-hip-thrust",
+    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/glutes/barbell-glute-bridge.gif",
+    "mediaId": "glutes/barbell-glute-bridge",
     "indicacion": "Fija la banca; no arquees la zona lumbar."
   },
   {
@@ -79,8 +79,8 @@
     "series": 3,
     "repeticiones": 10,
     "descansoSegundos": 120,
-    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/hamstrings/barbell-romanian-deadlift.gif",
-    "mediaId": "hamstrings/barbell-romanian-deadlift",
+    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/glutes/barbell-romanian-deadlift.gif",
+    "mediaId": "glutes/barbell-romanian-deadlift",
     "indicacion": "Cadera atrás, rodillas ligeramente flexionadas."
   },
   {
@@ -199,8 +199,8 @@
     "series": 2,
     "repeticiones": 15,
     "descansoSegundos": 60,
-    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/abs/crunch.gif",
-    "mediaId": "abs/crunch",
+    "gifUrl": "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0/abs/crunch-floor.gif",
+    "mediaId": "abs/crunch-floor",
     "indicacion": "Eleva el torso sin tirar del cuello."
   },
   {
